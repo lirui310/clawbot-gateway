@@ -1,0 +1,297 @@
+2026-05-19 15:43:15 | INFO     | main | 服务启动
+2026-05-19 15:43:17 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 15:43:17 | INFO     | main | 二维码已生成 qrcode=d58b90d96a3336d8bf4d
+2026-05-19 15:43:23 | WARNING  | main | API 鉴权失败 key=None
+2026-05-19 15:45:55 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 15:45:55 | INFO     | main | 二维码已生成 qrcode=c9f9f183a104b61e46f1
+2026-05-19 15:46:18 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_qrcode_status?qrcode=c9f9f183a104b61e46f161f84d4b364f "HTTP/1.1 200 OK"
+2026-05-19 15:46:18 | INFO     | main | 扫码登录成功 session=747d33bc63c8
+2026-05-19 15:46:18 | INFO     | ilink | [poll-start] session=747d33bc63c8
+2026-05-19 15:46:31 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:46:31 | INFO     | ilink | [msg-in] session=747d33bc63c8 from=o9cq80-RhFJgZpV8HLZJ text='你是谁'
+2026-05-19 15:46:38 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:46:38 | INFO     | main | [push] session=747d33bc63c8 to=o9cq80-RhFJgZpV8HLZJ text='测试下'
+2026-05-19 15:46:45 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:46:45 | INFO     | ilink | [msg-in] session=747d33bc63c8 from=o9cq80-RhFJgZpV8HLZJ text='哈哈哈'
+2026-05-19 15:46:51 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:46:51 | INFO     | main | [push] session=747d33bc63c8 to=o9cq80-RhFJgZpV8HLZJ text='可以'
+2026-05-19 15:47:03 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:47:07 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:47:07 | INFO     | main | [push] session=747d33bc63c8 to=o9cq80-RhFJgZpV8HLZJ text='你在干嘛'
+2026-05-19 15:47:21 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:47:29 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:47:29 | INFO     | main | [push] session=747d33bc63c8 to=o9cq80-RhFJgZpV8HLZJ text='你在干嘛'
+2026-05-19 15:47:40 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:47:58 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:48:16 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:48:34 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:48:52 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:49:11 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:49:31 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:49:37 | INFO     | main | 服务停止
+2026-05-19 15:49:38 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 15:49:38 | INFO     | main | 服务启动
+2026-05-19 15:49:38 | INFO     | ilink | [poll-start] session=747d33bc63c8
+2026-05-19 15:49:57 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:50:15 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:50:33 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:50:38 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:50:38 | INFO     | main | [push-ok] session=747d33bc63c8 to=o9cq80-RhFJgZpV8HLZJ text='继续推送' ctx=AARzJWAFAAABAAAAAAAm
+2026-05-19 15:50:51 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:50:57 | INFO     | main | 服务停止
+2026-05-19 15:50:59 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 15:50:59 | INFO     | main | 服务启动
+2026-05-19 15:50:59 | INFO     | ilink | [poll-start] session=747d33bc63c8
+2026-05-19 15:51:17 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:51:23 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:51:23 | INFO     | main | [push-ok] session=747d33bc63c8 to=o9cq80-RhFJgZpV8HLZJ text='推送消息' ctx=AARzJWAFAAABAAAAAAAm
+2026-05-19 15:51:31 | INFO     | ilink | [poll-stop] session=747d33bc63c8
+2026-05-19 15:51:32 | INFO     | main | 退出登录 session=747d33bc63c8
+2026-05-19 15:51:38 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 15:51:38 | INFO     | main | 二维码已生成 qrcode=acae7d2e39c567a26e1b
+2026-05-19 15:51:50 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_qrcode_status?qrcode=acae7d2e39c567a26e1b562b17f5d1aa "HTTP/1.1 200 OK"
+2026-05-19 15:51:50 | INFO     | main | 扫码登录成功 session=a7c43ddf191b
+2026-05-19 15:51:50 | INFO     | ilink | [poll-start] session=a7c43ddf191b
+2026-05-19 15:52:03 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:52:03 | INFO     | ilink | [msg-in] session=a7c43ddf191b from=o9cq80-RhFJgZpV8HLZJ text='你好'
+2026-05-19 15:52:08 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:52:08 | INFO     | main | [push-ok] session=a7c43ddf191b to=o9cq80-RhFJgZpV8HLZJ text='你也好' ctx=AARzJWAFAAABAAAAAADf
+2026-05-19 15:52:19 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:52:19 | INFO     | main | [push-ok] session=a7c43ddf191b to=o9cq80-RhFJgZpV8HLZJ text='继续发送' ctx=AARzJWAFAAABAAAAAADf
+2026-05-19 15:52:21 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:52:40 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:52:58 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:53:16 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:53:34 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:53:45 | INFO     | main | 服务停止
+2026-05-19 15:53:46 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 15:53:46 | INFO     | main | 服务启动
+2026-05-19 15:53:46 | INFO     | ilink | [poll-start] session=a7c43ddf191b
+2026-05-19 15:54:04 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:54:23 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:54:41 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:54:59 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:54:59 | INFO     | ilink | [poll-stop] session=a7c43ddf191b
+2026-05-19 15:54:59 | INFO     | main | 退出登录 session=a7c43ddf191b
+2026-05-19 15:55:00 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 15:55:00 | INFO     | main | 二维码已生成 qrcode=ad80dd0e3993b5ec9280
+2026-05-19 15:55:11 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_qrcode_status?qrcode=ad80dd0e3993b5ec92809c65388834ae "HTTP/1.1 200 OK"
+2026-05-19 15:55:11 | INFO     | main | 扫码登录成功 session=30c915fa303b
+2026-05-19 15:55:11 | INFO     | ilink | [poll-start] session=30c915fa303b
+2026-05-19 15:55:17 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:55:17 | INFO     | ilink | [msg-in] session=30c915fa303b from=o9cq80-RhFJgZpV8HLZJ text='你好'
+2026-05-19 15:55:24 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:55:24 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='你也好' used_ctx=AARzJWAFAAABAAAAAADg
+2026-05-19 15:55:24 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:55:30 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:55:30 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='你在干嘛' used_ctx=AARzJWAFAAABAAAAAADg
+2026-05-19 15:55:30 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:55:35 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:55:45 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:55:45 | INFO     | ilink | [msg-in] session=30c915fa303b from=o9cq80-RhFJgZpV8HLZJ text='你在干嘛'
+2026-05-19 15:55:52 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:55:52 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='我在玩' used_ctx=AARzJWAFAAABAAAAAAAd
+2026-05-19 15:55:52 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:56:04 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:56:14 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:56:14 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='哈哈哈' used_ctx=AARzJWAFAAABAAAAAAAd
+2026-05-19 15:56:14 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:56:22 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:56:40 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:56:58 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:57:16 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:57:23 | INFO     | main | 服务停止
+2026-05-19 15:57:24 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 15:57:24 | INFO     | main | 服务启动
+2026-05-19 15:57:24 | INFO     | ilink | [poll-start] session=30c915fa303b
+2026-05-19 15:57:42 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:57:45 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:57:45 | INFO     | ilink | [msg-in] session=30c915fa303b from=o9cq80-RhFJgZpV8HLZJ text='你是谁'
+2026-05-19 15:57:49 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:57:49 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='哈哈' used_ctx=AARzJWAFAAABAAAAAAAS
+2026-05-19 15:57:49 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:58:01 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:58:01 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='测试123' used_ctx=AARzJWAFAAABAAAAAAAS
+2026-05-19 15:58:01 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:58:03 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:58:17 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:58:17 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='哈哈' used_ctx=AARzJWAFAAABAAAAAAAS
+2026-05-19 15:58:17 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:58:21 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:58:39 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:58:57 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:59:16 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:59:31 | INFO     | main | 服务停止
+2026-05-19 15:59:32 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 15:59:32 | INFO     | main | 服务启动
+2026-05-19 15:59:32 | INFO     | ilink | [poll-start] session=30c915fa303b
+2026-05-19 15:59:50 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 15:59:54 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:59:54 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='哈哈' used_ctx=AARzJWAFAAABAAAAAAAS
+2026-05-19 15:59:54 | INFO     | main | [sendmessage-response] {}
+2026-05-19 15:59:58 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 15:59:58 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='推送123' used_ctx=AARzJWAFAAABAAAAAAAS
+2026-05-19 15:59:58 | INFO     | main | [sendmessage-response] {}
+2026-05-19 16:00:09 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:00:27 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:00:45 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:01:03 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:01:22 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:01:40 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:01:58 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:02:16 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:02:34 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:02:53 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:02:53 | INFO     | main | 服务停止
+2026-05-19 16:02:55 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 16:02:55 | INFO     | main | 服务启动
+2026-05-19 16:02:55 | INFO     | ilink | [poll-start] session=30c915fa303b
+2026-05-19 16:03:09 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getconfig "HTTP/1.1 200 OK"
+2026-05-19 16:03:09 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:03:09 | INFO     | main | [push-ok] session=30c915fa303b to=o9cq80-RhFJgZpV8HLZJ text='哈哈'
+2026-05-19 16:03:13 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:03:16 | INFO     | ilink | [poll-stop] session=30c915fa303b
+2026-05-19 16:03:16 | INFO     | main | 退出登录 session=30c915fa303b
+2026-05-19 16:03:18 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 16:03:18 | INFO     | main | 二维码已生成 qrcode=a53e0a9c4f3e2f35b86c
+2026-05-19 16:03:27 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_qrcode_status?qrcode=a53e0a9c4f3e2f35b86ce6565fe13f54 "HTTP/1.1 200 OK"
+2026-05-19 16:03:27 | INFO     | main | 扫码登录成功 session=30ec99985dfb
+2026-05-19 16:03:27 | INFO     | ilink | [poll-start] session=30ec99985dfb
+2026-05-19 16:03:38 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:03:38 | INFO     | ilink | [getupdates] 1 msg(s): [(1, 'o9cq80-RhFJgZpV8', 'AARzJWAFAAABAAAA')]
+2026-05-19 16:03:38 | INFO     | ilink | [ctx-update] type=1(user) from=o9cq80-RhFJgZpV8HLZJ ctx=AARzJWAFAAABAAAAAABI
+2026-05-19 16:03:38 | INFO     | ilink | [msg-in] session=30ec99985dfb from=o9cq80-RhFJgZpV8HLZJ text='hello'
+2026-05-19 16:03:43 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getconfig "HTTP/1.1 200 OK"
+2026-05-19 16:03:43 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:03:43 | INFO     | main | [push-ok] session=30ec99985dfb to=o9cq80-RhFJgZpV8HLZJ text='哈哈'
+2026-05-19 16:03:53 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getconfig "HTTP/1.1 200 OK"
+2026-05-19 16:03:53 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:03:53 | INFO     | main | [push-ok] session=30ec99985dfb to=o9cq80-RhFJgZpV8HLZJ text='今天周几'
+2026-05-19 16:03:56 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:04:15 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:04:33 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:04:51 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:05:09 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:05:27 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:05:46 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:06:04 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:06:22 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:06:40 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:06:58 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:07:16 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:07:35 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:07:53 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:08:11 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:08:29 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:08:33 | INFO     | main | 服务停止
+2026-05-19 16:08:34 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 16:08:34 | INFO     | main | 服务启动
+2026-05-19 16:08:34 | INFO     | ilink | [poll-start] session=30ec99985dfb
+2026-05-19 16:08:52 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:09:10 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:09:17 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:09:17 | INFO     | main | [push-ok] session=30ec99985dfb to=o9cq80-RhFJgZpV8HLZJ text='哈哈' ctx=AARzJWAFAAABAAAAAABI
+2026-05-19 16:09:27 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:09:27 | INFO     | main | [push-ok] session=30ec99985dfb to=o9cq80-RhFJgZpV8HLZJ text='你在干嘛' ctx=AARzJWAFAAABAAAAAABI
+2026-05-19 16:09:29 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:09:47 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:10:05 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:10:23 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:10:41 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:10:59 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:11:18 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:11:20 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:11:20 | INFO     | main | [push-ok] session=30ec99985dfb to=o9cq80-RhFJgZpV8HLZJ text='来自对外API的测试消息' ctx=AARzJWAFAAABAAAAAABI
+2026-05-19 16:11:25 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:11:25 | INFO     | main | [push-ok] session=30ec99985dfb to=o9cq80-RhFJgZpV8HLZJ text='省略session_id也可以推送' ctx=AARzJWAFAAABAAAAAABI
+2026-05-19 16:11:32 | WARNING  | main | API 鉴权失败 key=wrong-key
+2026-05-19 16:11:36 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:11:54 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:12:12 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:12:38 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:12:57 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:13:15 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:13:33 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:13:51 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:14:09 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:14:28 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:14:46 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:15:04 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:15:22 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:15:40 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:15:48 | INFO     | main | 服务停止
+2026-05-19 16:15:49 | INFO     | ilink | [restore] 恢复 1 个 session
+2026-05-19 16:15:49 | INFO     | main | 服务启动
+2026-05-19 16:15:49 | INFO     | ilink | [poll-start] session=30ec99985dfb
+2026-05-19 16:16:07 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:16:07 | INFO     | ilink | [poll-stop] session=30ec99985dfb
+2026-05-19 16:16:07 | INFO     | main | 退出登录 session=30ec99985dfb
+2026-05-19 16:16:11 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 16:16:11 | INFO     | main | 二维码已生成 qrcode=a7a73331f82b2bc223b6
+2026-05-19 16:16:23 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_qrcode_status?qrcode=a7a73331f82b2bc223b648f5fe9a796e "HTTP/1.1 200 OK"
+2026-05-19 16:16:23 | INFO     | main | 扫码登录成功 session=9d88ce0efe50
+2026-05-19 16:16:23 | INFO     | ilink | [poll-start] session=9d88ce0efe50
+2026-05-19 16:16:30 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:16:30 | INFO     | ilink | [getupdates] 1 msg(s): [(1, 'o9cq80-RhFJgZpV8', 'AARzJWAFAAABAAAA')]
+2026-05-19 16:16:30 | INFO     | ilink | [ctx-update] type=1(user) from=o9cq80-RhFJgZpV8HLZJ ctx=AARzJWAFAAABAAAAAADl
+2026-05-19 16:16:30 | INFO     | ilink | [msg-in] session=9d88ce0efe50 from=o9cq80-RhFJgZpV8HLZJ text='好'
+2026-05-19 16:16:34 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:16:34 | INFO     | main | [push] session=9d88ce0efe50 to=o9cq80-RhFJgZpV8HLZJ text='你也好'
+2026-05-19 16:16:42 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:16:42 | INFO     | main | [push] session=9d88ce0efe50 to=o9cq80-RhFJgZpV8HLZJ text='你在干嘛'
+2026-05-19 16:16:48 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:16:56 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:16:56 | INFO     | main | [push] session=9d88ce0efe50 to=o9cq80-RhFJgZpV8HLZJ text='哈哈哈哈哈'
+2026-05-19 16:17:06 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:17:11 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 16:17:11 | INFO     | main | [push] session=9d88ce0efe50 to=o9cq80-RhFJgZpV8HLZJ text='哈哈哈哟西'
+2026-05-19 16:17:24 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:17:42 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:18:01 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:18:19 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:18:39 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:18:57 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:19:15 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:19:34 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:19:52 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:20:10 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:20:28 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:20:46 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:21:05 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:21:23 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:21:41 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:21:59 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:22:17 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:22:36 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:22:54 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:23:12 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:23:30 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:23:48 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:24:06 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:24:25 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 16:24:35 | INFO     | ilink | [poll-stop] session=9d88ce0efe50
+2026-05-19 16:24:35 | INFO     | main | 退出登录 session=9d88ce0efe50
+2026-05-19 08:25:12 | INFO     | main | 服务启动
+2026-05-19 08:25:31 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_bot_qrcode?bot_type=3 "HTTP/1.1 200 OK"
+2026-05-19 08:25:31 | INFO     | main | 二维码已生成 qrcode=c40abe491297bd609201
+2026-05-19 08:25:43 | INFO     | httpx | HTTP Request: GET https://ilinkai.weixin.qq.com/ilink/bot/get_qrcode_status?qrcode=c40abe491297bd609201c0832b7e24a9 "HTTP/1.1 200 OK"
+2026-05-19 08:25:43 | INFO     | main | 扫码登录成功 session=24e97d92ec05
+2026-05-19 08:25:43 | INFO     | ilink | [poll-start] session=24e97d92ec05
+2026-05-19 08:25:53 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:25:53 | INFO     | ilink | [getupdates] 1 msg(s): [(1, 'o9cq80-RhFJgZpV8', 'AARzJWAFAAABAAAA')]
+2026-05-19 08:25:53 | INFO     | ilink | [ctx-update] type=1(user) from=o9cq80-RhFJgZpV8HLZJ ctx=AARzJWAFAAABAAAAAABg
+2026-05-19 08:25:53 | INFO     | ilink | [msg-in] session=24e97d92ec05 from=o9cq80-RhFJgZpV8HLZJ text='你好'
+2026-05-19 08:25:57 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 08:25:57 | INFO     | main | [push] session=24e97d92ec05 to=o9cq80-RhFJgZpV8HLZJ text='哈哈哈'
+2026-05-19 08:26:04 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 08:26:04 | INFO     | main | [push] session=24e97d92ec05 to=o9cq80-RhFJgZpV8HLZJ text='继续测试'
+2026-05-19 08:26:11 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:26:14 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/sendmessage "HTTP/1.1 200 OK"
+2026-05-19 08:26:14 | INFO     | main | [push] session=24e97d92ec05 to=o9cq80-RhFJgZpV8HLZJ text='完美得很'
+2026-05-19 08:26:29 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:26:48 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:27:06 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:27:24 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:27:43 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:28:02 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
+2026-05-19 08:28:20 | INFO     | httpx | HTTP Request: POST https://ilinkai.weixin.qq.com/ilink/bot/getupdates "HTTP/1.1 200 OK"
